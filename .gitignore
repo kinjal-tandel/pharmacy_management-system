@@ -1,0 +1,29 @@
+
+# Private configuration
+.env
+.env.*
+!.env.example
+
+# Admin setup script - contains hardcoded credentials
+create_admin.php
+
+# Development test file
+test.php
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies
+vendor/
+node_modules/
