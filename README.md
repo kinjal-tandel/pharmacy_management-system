@@ -127,6 +127,27 @@ Update the database connection settings in `db.php` according to your local envi
 - Email notifications.
 - Enhanced reporting and analytics.
 
+## Screenshots
+
+### Customer Homepage
+![Homepage](screenshots/homepage.png)
+
+### Products Page
+![Products](screenshots/products.png)
+
+### Shopping Cart
+![Cart](screenshots/cart.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Order Management
+![Orders](screenshots/orders.png)
+
+### Delivery Dashboard
+![Delivery Dashboard](screenshots/delivery-dashboard.png)
+
+
 ## Project Purpose
 
 This project demonstrates the practical implementation of PHP, MySQL and web development concepts through a multi-module pharmacy management application.
